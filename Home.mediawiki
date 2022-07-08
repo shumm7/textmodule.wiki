@@ -1,0 +1,9 @@
+== textmoduleについて ==
+textmoduleはAviUtl用の様々な関数を提供するライブラリ群です。<br>
+
+=== ダウンロード ===
+https://github.com/shumm7/textmodule <br>
+
+=== 関連サイト ===
+https://shummg.work/downloads/aviutl-scripts/textmodule （Shu Works）<br>
+https://hazumurhythm.com/a/Suq1/ （アマゾンっぽい）<br>
